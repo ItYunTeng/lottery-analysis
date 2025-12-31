@@ -2,10 +2,11 @@
 __pycache__/
 *.py[codz]
 *$py.class
+.DS_Store
 # git rm -r --cached .idea
 # C extensions
 *.so
-.idea
+.idea/
 # Distribution / packaging
 .Python
 build/
